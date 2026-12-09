@@ -1,1 +1,0 @@
-import{_ as a,o as t,c as r,ak as i}from"./chunks/framework.Ci3-kBoS.js";const p=JSON.parse('{"title":"QCar 2 Labs","description":"","frontmatter":{},"headers":[],"relativePath":"index.md","filePath":"index.md"}'),n={name:"index.md"};function s(o,e,l,c,d,h){return t(),r("div",null,[...e[0]||(e[0]=[i("",5)])])}const m=a(n,[["render",s]]);export{p as __pageData,m as default};
